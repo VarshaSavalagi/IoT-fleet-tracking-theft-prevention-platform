@@ -1,0 +1,6 @@
+paho-mqtt
+pandas
+streamlit
+folium
+streamlit-folium
+reportlab
